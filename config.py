@@ -74,3 +74,10 @@ TERCILES_LST_PONDERES = True                # terciles de LST relative pondéré
 SEUILS_CARENCE = (1 / 3, 2 / 3)             # accès bon < 1/3 <= intermédiaire < 2/3 <= faible
 SEUIL_ROBUSTESSE_DOUBLE_PEINE = 0.70        # part des habitants en double peine conservée par une variante
 SEUIL_SPEARMAN_VARIANTES_LST = 0.90         # stabilité de la LST des secteurs entre variantes
+
+# --- Base PostgreSQL (phase 3) : pas de mot de passe ici (pgpass.conf, hors dépôt) ---
+PG_HOTE = "localhost"
+PG_PORT = 5432
+PG_BASE = f"chaleur_{VILLE}"
+PG_ROLE_PROPRIO = "chaleur_proprio"
+PG_ROLE_LECTURE = "chaleur_lecture"
